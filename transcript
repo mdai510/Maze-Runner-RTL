@@ -1,0 +1,76 @@
+vsim -gui work.MazeRunner_tb -voptargs=+acc
+# vsim -gui work.MazeRunner_tb -voptargs="+acc" 
+# Start time: 20:09:52 on Apr 29,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading sv_std.std
+# Loading work.MazeRunner_tb(fast)
+# Loading work.MazeRunner(fast)
+# Loading work.reset_synch(fast)
+# Loading work.UART_wrapper(fast)
+# Loading work.UART(fast)
+# Loading work.UART_tx(fast)
+# Loading work.UART_rx(fast)
+# Loading work.cmd_proc(fast)
+# Loading work.maze_solve(fast)
+# Loading work.navigate(fast)
+# Loading work.inert_intf(fast)
+# Loading work.SPI_main(fast)
+# Loading work.inertial_integrator(fast)
+# Loading work.IR_math(fast)
+# Loading work.PID(fast)
+# Loading work.MtrDrv(fast)
+# Loading work.DutyScaleROM(fast)
+# Loading work.PWM12(fast)
+# Loading work.sensor_intf(fast)
+# Loading work.A2D_intf(fast)
+# Loading work.PWM8(fast)
+# Loading work.piezo_drv(fast)
+# Loading work.RemoteComm(fast)
+# Loading work.RunnerPhysics(fast)
+# Loading work.SPI_iNEMO4(fast)
+# Loading work.inverse_PWM12e(fast)
+# Loading work.ADC128S_FC(fast)
+# Loading work.SPI_ADC128S(fast)
+add wave -position insertpoint sim:/MazeRunner_tb/*
+# Profiling will collect calltree information
+add wave -position insertpoint sim:/MazeRunner_tb/iDUT/*
+add wave -position insertpoint sim:/MazeRunner_tb/iCMD/*
+add wave -position insertpoint sim:/MazeRunner_tb/iPHYS/*
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading work.MazeRunner_tb(fast)
+# Loading work.MazeRunner(fast)
+# Loading work.reset_synch(fast)
+# Loading work.UART_wrapper(fast)
+# Loading work.UART(fast)
+# Loading work.UART_tx(fast)
+# Loading work.UART_rx(fast)
+# Loading work.cmd_proc(fast)
+# Loading work.maze_solve(fast)
+# Loading work.navigate(fast)
+# Loading work.inert_intf(fast)
+# Loading work.SPI_main(fast)
+# Loading work.inertial_integrator(fast)
+# Loading work.IR_math(fast)
+# Loading work.PID(fast)
+# Loading work.MtrDrv(fast)
+# Loading work.DutyScaleROM(fast)
+# Loading work.PWM12(fast)
+# Loading work.sensor_intf(fast)
+# Loading work.A2D_intf(fast)
+# Loading work.PWM8(fast)
+# Loading work.piezo_drv(fast)
+# Loading work.RemoteComm(fast)
+# Loading work.RunnerPhysics(fast)
+# Loading work.SPI_iNEMO4(fast)
+# Loading work.inverse_PWM12e(fast)
+# Loading work.ADC128S_FC(fast)
+# Loading work.SPI_ADC128S(fast)
+run -all
+# CMD: Calibrate
+# ACK received: 0xa5
+# CMD: Solve maze: left affinity
+# ** Fatal: TIMEOUT: maze not solved within 10M cycles
+#    Time: 103599695 ns  Scope: MazeRunner_tb.wait_for_solve File: /filespace/n/naraghuraman/ECE551/FinalProject/MazeRunner_tb.sv Line: 101
+# ** Note: $finish    : /filespace/n/naraghuraman/ECE551/FinalProject/MazeRunner_tb.sv(101)
+#    Time: 103599695 ns  Iteration: 1  Region: /MazeRunner_tb/wait_for_solve
